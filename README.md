@@ -8,7 +8,7 @@ The open framework and file convention for a vibegraph. It defines VIBEGRAPH.md,
 
 [What is a vibegraph?](https://vibegraph.md/what-is-a-vibegraph/) · [Specification](SPEC.md) · [Example](examples/maya-okafor.vibegraph) · [Templates](templates/your-name.vibegraph) · [Whitepaper (PDF)](whitepaper/vibegraph-whitepaper.pdf) · [vibegraph.ai](https://vibegraph.ai)
 
-Published specification: 3.0 · MIT (templates, schema, code) · CC-BY 4.0 (prose)
+Published specification: 3.1 · MIT (templates, schema, code) · CC-BY 4.0 (prose)
 
 </div>
 
@@ -18,11 +18,13 @@ Published specification: 3.0 · MIT (templates, schema, code) · CC-BY 4.0 (pros
 
 Your vibes (your personality, taste, voice, values, purpose, and aesthetic) are what AI gets wrong about you by default, because nobody wrote them down anywhere a machine could read them.
 
+AI generates the average when it doesn't know the human prompting it or the people the work is for. A vibegraph gives AI rich context about its owner and the people their brand serves. Create with AI, not by AI: the point of view stays yours, and AI does the labor.
+
 **A vibegraph is a living map of who you are, recorded for your AI.**
 
 Formally, a vibegraph is the network of identity, context, knowledge, and memory that governs how AI thinks, writes, and acts for one human, and any businesses they own or operate. The name says what it is. *Vibe* is you, the mix of personality, taste, values, and story that makes you recognizably you. *Graph* is a map of how things connect, the way a knowledge graph maps facts.
 
-Everyone who uses AI for real work already has one, spread across a notes app, a folder of documents, a few platform memories, and a great deal that lives only in their head. Two things turn that pile into a vibegraph: a human-authored identity core, and a root file with a fixed name that any agent reads first. Without them, it is context. With them, it is a graph any agent can walk, a permission model you can reason about, and an asset that moves unchanged when a better tool ships.
+Everyone who uses AI for real work already has one, spread across a notes app, a folder of documents, a few platform memories, and a great deal that lives only in their head. Two things turn that pile into a vibegraph: an identity core its owner writes and approves, and a root file with a fixed name that any agent reads first. Without them, it is context. With them, it is a graph any agent can walk, a permission model you can reason about, and an asset that moves unchanged when a better tool ships.
 
 A vibegraph is living, not frozen. It changes as you do, and you approve every change. The guided builder at [vibegraph.ai](https://vibegraph.ai) is adding a monthly vibecheck that shows you how your vibes are changing. It is coming soon.
 
@@ -89,7 +91,7 @@ Nothing is exposed by omission. See [SPEC.md §3 and §4](SPEC.md#3-the-root-fil
 Put this in AGENTS.md, and the same text in CLAUDE.md, in any repository or workspace you work in:
 
 ```markdown
-## Who you emulate
+## Who you work for
 Before starting, read `VIBEGRAPH.md` (in this repo, or at `~/vibegraph/VIBEGRAPH.md`).
 It defines the person and brands this work belongs to. Follow its read order and scopes.
 Do not read entries marked `scope: private` unless they have been granted for this session.
@@ -99,7 +101,7 @@ Codex, Cursor, Copilot, and Gemini CLI read AGENTS.md. Claude Code reads CLAUDE.
 
 ## The paste test
 
-Open a fresh session in any model. Paste VIBEGRAPH.md, your identity file, and one brand file. Ask for a piece of work you do often. The output should sound like you on the first generation. If it does not, the core is incomplete, not the tool.
+Open a fresh session in any model. Paste VIBEGRAPH.md, your identity file, and one brand file. Ask for a piece of work you do often. The output should start from you: your positions, your stories, your vocabulary. If it could have been written for anyone, the core is incomplete, not the tool.
 
 ## Start
 
@@ -114,7 +116,7 @@ Want a guided build with an AI coach instead? That is what [vibegraph.ai](https:
 
 | Path | What it is |
 |---|---|
-| [SPEC.md](SPEC.md) | The specification, version 3.0 |
+| [SPEC.md](SPEC.md) | The specification, version 3.1 |
 | [examples/](examples) | The Maya Okafor worked example |
 | [templates/](templates) | A blank vibegraph in the reference layout |
 | [schema/](schema) | JSON Schemas for the front matter |
