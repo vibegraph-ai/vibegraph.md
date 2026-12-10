@@ -7,7 +7,7 @@ const escape = value => value.replace(/&/g, '&amp;').replace(/</g, '&lt;').repla
 const organization = { '@type': 'Organization', '@id': 'https://vibegraph.ai/#organization', name: 'Raizen Labs, LLC', url: 'https://vibegraph.ai/' };
 const person = { '@type': 'Person', '@id': 'https://ryancharleston.com/#person', name: 'Ryan Charleston', url: 'https://ryancharleston.com' };
 const website = { '@type': 'WebSite', '@id': `${origin}/#website`, name: 'vibegraph.md', url: `${origin}/`, publisher: { '@id': organization['@id'] }, inLanguage: 'en' };
-const framework = { '@type': 'CreativeWork', '@id': `${origin}/#framework`, name: 'vibegraph.md', url: `${origin}/`, description: 'The open framework and file convention for a vibegraph.', creator: { '@id': person['@id'] }, version: '3.0', sameAs: ['https://github.com/vibegraph-ai/vibegraph.md/tree/v3.0'] };
+const framework = { '@type': 'CreativeWork', '@id': `${origin}/#framework`, name: 'vibegraph.md', url: `${origin}/`, description: 'The open framework and file convention for a vibegraph.', creator: { '@id': person['@id'] }, version: '3.1', sameAs: ['https://github.com/vibegraph-ai/vibegraph.md/tree/main'] };
 const term = { '@type': 'DefinedTerm', '@id': `${articleUrl}#term`, name: 'vibegraph', description: content.definition, url: articleUrl };
 const schema = nodes => `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': [organization, person, website, framework, term, ...nodes] }).replace(/</g, '\\u003c')}</script>`;
 let homepage = readFileSync('docs/index.html', 'utf8');
