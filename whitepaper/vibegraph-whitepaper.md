@@ -4,7 +4,7 @@
 
 Formally, a vibegraph is the network of identity, context, knowledge, and memory that governs how AI thinks, writes, and acts for one human, and any businesses they own or operate.
 
-**Version 3.0 · November 2026 · Ryan Charleston · vibegraph.md · vibegraph.ai**
+**Version 3.1 · December 2026 · Ryan Charleston · vibegraph.md · vibegraph.ai**
 
 ---
 
@@ -26,11 +26,15 @@ This paper defines the term, describes the anatomy of a vibegraph, shows where t
 
 Large language models are trained on the written output of millions of people and optimized to produce the most probable response. Probable means average. When a model knows nothing about you, the average is the best it can do.
 
+"Slop" is the popular word for this, and it is an imprecise one. People usually mean average or below-average content made with AI, often in a lazy or fully automated way. The label is subjective. Some of what gets called slop is entertaining, and some of it is perfectly useful. A restaurant menu written entirely by AI still tells you what is for sale. Generic output is only a problem where the work is supposed to carry someone's perspective, taste or judgment. That is the case this paper addresses, and the reason it uses the more exact term, the average. The quality it names is not unique to machines: a person can write the average too, and the problem is the missing point of view, whoever or whatever made the work.
+
+AI generates the average when it doesn't know the human prompting it or the people the work is for. A vibegraph gives AI rich context about its owner and the people their brand serves.
+
 Anyone who uses AI for real work has felt the consequences.
 
 **You repeat yourself constantly.** Every new chat, every new tool, every new agent begins with the same ritual: here is who I am, here is what I do, here is how I write, here is what I am working on. The context you type into one tool is gone the moment you open another.
 
-**The output is generic.** Ask ten professionals in the same field to generate a post on the same topic and the results are nearly interchangeable, because the model draws on the same averaged prior for all ten. The people who notice most are the ones with the most to lose: creators, coaches, consultants, and founders whose voice is the business. Generic output erodes that voice with every draft.
+**The output is generic.** Ask ten professionals in the same field to generate a post on the same topic and the results are nearly interchangeable, because the model draws on the same averaged prior for all ten. The people who notice most are the ones with the most to lose: creators, coaches, consultants, and founders whose voice is the business. Generic output erodes that voice with every draft. The same holds for the reader. A model that does not know who the work is for writes to everyone, and so to no one in particular. In a vibegraph, the people a brand serves are written into its value proposition and its messaging.
 
 **Platform memory does not solve it, and adds a problem of its own.** ChatGPT remembers some things about you. Claude remembers other things. Gemini calls its version personal intelligence. None of them can see the others, you cannot fully inspect any of them, and none of it moves when a better tool ships next quarter. What they accumulate is a history of what you did, filtered through what a model happened to notice. That is not a deliberate statement of who you are today, and it does not track who you are becoming.
 
@@ -40,7 +44,7 @@ The software industry already solved a version of this for code. AGENTS.md, a pl
 
 There is no equivalent for a person. That is the gap a vibegraph fills.
 
-> Where AGENTS.md tells an agent how to work on your code, a vibegraph tells an agent how to work not just for you, but as you.
+> Where AGENTS.md tells an agent how to work on your code, a vibegraph tells an agent who it is working for.
 
 ---
 
@@ -56,7 +60,7 @@ A vibegraph is an attempt to understand and organize that context in the followi
 
 1. **An identity core.** A human-authored statement of who the person is, built from validated instruments rather than inferred thinly from behavior: a two-part personality assessment (the Big Five via the IPIP-NEO-120, and the Enneagram, reconciled in one integrated reading), any further instruments the person has taken, a four-pillar Ikigai, and a personal brand (twelve Brand Context elements and eight Brand Visuals elements). Business brands the person owns or operates sit beside the personal brand, built with organizational instruments (Aaker's dimensions, a Jungian archetype, the Golden Circle). The core is small, stable, and safe to share. It is the part every AI interaction should start from.
 
-2. **A root file.** A single markdown file, always named VIBEGRAPH.md, always at the root, that any agent reads first. It says who the agent is working for or working as, links every part of the graph with a kind and a scope, and states the read order. It is to a vibegraph what index.html is to a website and what AGENTS.md is to a repository.
+2. **A root file.** A single markdown file, always named VIBEGRAPH.md, always at the root, that any agent reads first. It says who the agent is working for, links every part of the graph with a kind and a scope, and states the read order. It is to a vibegraph what index.html is to a website and what AGENTS.md is to a repository.
 
 3. **Context sources and areas, linked by scope.** Context sources are the systems that already hold context: an Obsidian vault, a Notion workspace, a memory layer such as Mem0 or Zep, a project's AGENTS.md, an agent that runs on the graph. Areas are the domains the person adds when a real use case demands one (career, money, health, tech, goals, and on the business side finance, CRM, marketing, content, operations), each listing entries that point into those sources with a route to reach them. The root file registers each with a kind (identity, brand, area, source, memory, project, skill, agent) and a scope (public, scoped, private). Nothing is exposed by omission.
 
@@ -64,11 +68,13 @@ The identity core and the root file are what make it a vibegraph. Without them, 
 
 **What a vibegraph is not.** It is not a notes app, a memory layer, or an AI operating system; those are context sources or consumers of it. It is not shared. A single vibegraph represents exactly one human, and there is no global vibegraph. A business brand inside a person's vibegraph can be shared with other people inside that business, but the graph itself has one owner. A vibegraph is not scraped. A core vibegraph is written on purpose, through assessment and brand work, not inferred from an inbox. It is plain markdown at its simplest and an encrypted, permissioned vault at its most complete, owned and hosted by the person it describes.
 
-Two design decisions separate a vibegraph from the memory products it composes with. Memory layers remember what happened; a vibegraph defines who you are. And a vibegraph works today, with zero platform adoption required. Use it with your AI tools and the output becomes something that matches the "vibes" of its creator; high-fidelity, high-quality results that are the opposite of AI slop. Where AGENTS.md tells an agent how to work on your code, a vibegraph tells an agent how to work as, and for, you.
+Two design decisions separate a vibegraph from the memory products it composes with. Memory layers remember what happened; a vibegraph defines who you are. And a vibegraph works today, with zero platform adoption required. Use it with your AI tools and the output starts from its owner's positions, taste, and vocabulary instead of from the average. Where AGENTS.md tells an agent how to work on your code, a vibegraph tells an agent who it is working for.
 
 The word is a common noun. "vibegraph" (lowercase v) is not a product name and carries no trademark. The open framework and file convention are published at vibegraph.md under a permissive MIT license. A guided builder for the identity core is available at vibegraph.ai. Neither is required to have a vibegraph; both exist to make a good one faster.
 
 ### 2.1 Design principles
+
+**Create with AI, not by AI.** A vibegraph exists so that the point of view in AI-assisted work stays its owner's. AI does the labor: drafting, organizing, and acting within the scopes it has been granted. The owner supplies the perspective, the taste, and the judgment. The framework is not a way to hand a person's voice to a machine and walk away.
 
 **Human-authored, not scraped.** The core is built deliberately, through structured self-assessment and brand work, not inferred from an inbox. Passive inference produces a model's opinion of you. A vibegraph is your statement of record. The two coexist: a vibegraph makes an excellent seed and correction layer for passive memory systems.
 
@@ -243,7 +249,7 @@ A vibegraph is not a competitor to the tools a person already uses. Each of them
 | SKILL.md files | Executable procedures; live in the skills area | skill | scoped |
 | Notion Business, Slite, Guru, Tettra | Team knowledge store; a source for a business brand's areas | source | scoped |
 | Delphi, Personal.ai, HeyGen, ElevenLabs | Outward-facing clone surfaces; consumers of a public slice of the core | agent | public slice only |
-| A vibeclone | Inward-facing agent that runs on the whole graph within granted scopes | agent | per grant |
+| A vibeclone | A disclosed stand-in that greets the owner's visitors, or an agent that works for the owner, running on the graph within granted scopes | agent | per grant |
 | Context graphs and organizational decision stores | Org-anchored decision records; a business brand's areas can link to one | source | scoped |
 | Courses and templates (PARA courses, PPV, Ultimate Brain) | Methods for building and maintaining areas; not context sources | none | n/a |
 
@@ -271,7 +277,7 @@ VIBEGRAPH.md is a fixed name at the root, capitalized to match AGENTS.md and CLA
 
 ```markdown
 ---
-vibegraph: "3.0"
+vibegraph: "3.1"
 owner: Maya Okafor
 role: owner
 identity: identity/maya-okafor.md
@@ -280,7 +286,7 @@ updated: 2026-10-10
 
 # Maya Okafor's vibegraph
 
-Read this file first. It tells you who you emulate and where everything else lives.
+Read this file first. It tells you who you work for and where everything else lives.
 Read entries marked `when: always` before any task. Read `when: on-task` entries only when the
 task needs them. Never read `scope: private` entries unless the owner has granted them for this session.
 Context sources are where context lives; areas are what it is about, and an area's entries point into sources.
@@ -365,11 +371,13 @@ Naming rules. The identity file is named after the person, because a fixed name 
 Put this in AGENTS.md, and the same text in CLAUDE.md, in any repository or workspace the person works in:
 
 ```markdown
-## Who you emulate
+## Who you work for
 Before starting, read `VIBEGRAPH.md` (in this repo, or at `~/vibegraph/VIBEGRAPH.md`).
 It defines the person and brands this work belongs to. Follow its read order and scopes.
 Do not read entries marked `scope: private` unless they have been granted for this session.
 ```
+
+Version 3.0 of the spec titled the stanza "Who you emulate". Both headings are valid, and checkers accept either.
 
 Ten seconds to add, and every coding agent that honors AGENTS.md or CLAUDE.md picks up the graph. Both files are needed: Codex, Cursor, Copilot, and Gemini CLI read AGENTS.md; Claude Code reads CLAUDE.md and sees AGENTS.md only through an import line. This stanza is the adoption vector. It is the vibegraph equivalent of the rich-preview payoff that spread Open Graph tags.
 
@@ -387,7 +395,7 @@ Two placement modes. Standalone: the vibegraph lives in its own folder and repos
 
 ### 7.6 The acceptance test
 
-Open a fresh session in any model. Paste VIBEGRAPH.md, the identity file, and one brand file. Ask for a piece of work the owner does often. The output should sound like the owner on the first generation. If it does not, the core is incomplete, not the tool. This is the test the reference repository's README leads with.
+Open a fresh session in any model. Paste VIBEGRAPH.md, the identity file, and one brand file. Ask for a piece of work the owner does often. The output should start from the owner: their positions, their stories, their vocabulary. If it could have been written for anyone, the core is incomplete, not the tool. This is the test the reference repository's README leads with.
 
 ![Figure 4: the root file and the four consumption modes](figures/figure-4-root-file-and-consumption.svg)
 
@@ -453,7 +461,7 @@ A vibegraph concentrates risk in exchange for concentrating value; the design's 
 
 ## 9. Use cases
 
-**Output in your voice, on the first draft.** The founding use case. A creator, consultant, or founder with a vibegraph gets output in their voice, aligned with their positioning, styled to their brand, from any AI tool, on the first generation instead of the fifth revision.
+**Work that starts from you, on the first draft.** The founding use case. A creator, consultant, or founder with a vibegraph gets output that carries their positions and vocabulary, aimed at the people their brand serves and styled to their brand, from any AI tool, on the first generation instead of the fifth revision.
 
 **One source of truth across every tool.** The same identity core feeds the chat tool, the writing assistant, the design tool, the email drafter, and the agent that queues posts. One root file ends the drift between tools that each hold a slightly different, slightly stale picture of you.
 
@@ -465,7 +473,7 @@ A vibegraph concentrates risk in exchange for concentrating value; the design's 
 
 **Agency and consultant onboarding, upgraded.** Agencies extract a shallow vibegraph from every client today; they call it a discovery questionnaire, it lives in a document, and it gets read twice. Rebuilt as a vibegraph, client discovery produces a structured client-context file the agency loads into every AI tool it uses for that account. The root file records the arrangement: `role: agency` says an outside party built and maintains the graph. For the client, the vibegraph is theirs to keep when the engagement ends.
 
-**Seeding memory and clones.** A vibegraph is the natural seed for any memory layer and the natural substrate for a clone of oneself, giving passive systems a verified foundation instead of weeks of cold-start inference.
+**Seeding memory and stand-ins.** A vibegraph is the natural seed for any memory layer and the record a vibeclone speaks from (section 10), giving both a verified foundation instead of weeks of cold-start inference.
 
 **Forms and intake, automated.** Applications, vendor onboarding, speaker forms: repetitive, and answerable almost entirely from a well-kept vibegraph. An agent with scoped access to the relevant areas fills them and asks the owner only for what is new.
 
@@ -473,11 +481,19 @@ A vibegraph concentrates risk in exchange for concentrating value; the design's 
 
 ## 10. The vibeclone
 
-The most ambitious consumer of a vibegraph will be a vibeclone: an agent that runs on a person's vibegraph and operates in their likeness, thinking through their frameworks, writing in their voice, making the calls they would make, within the scopes they have granted.
+A vibeclone is a disclosed stand-in for one human, powered by their vibegraph, that greets your visitors and hands them to you.
 
-The distinction between a vibeclone and today's clone products is the direction of service. Existing clone platforms point outward at an audience: fans and clients talk to a chatbot trained on a creator's content. A vibeclone points inward, working for its owner across their tools and tasks, with the vibegraph as its persistent, owner-authored source of self. Pointed outward, the same graph feeds the clone platforms as a public slice. The better the vibegraph, the less the clone has to guess.
+Picture the opening section of a consultant's, coach's, or author's website. A visitor arrives with questions at an hour when the owner is not there. The vibeclone answers from what the owner has said and written, and books a call with the real person. It is the opposite of broadcast content. It answers someone who came to the owner, and its job ends in a conversation with the human.
 
-A vibeclone raises questions of its own (capability boundaries, disclosure norms, delegation limits, identity verification) that deserve more than a section. For this paper one sentence suffices: the vibegraph is the prerequisite. There is no faithful clone of an uncodified person.
+Three rules keep it honest:
+
+1. It always says it is a clone and never passes as the person.
+2. It speaks only from the owner's vibegraph and says so when it does not know.
+3. It always offers the handoff to the real human, and the owner can read what it said.
+
+The same graph can also run an agent that works for its owner inside their own tools, within the scopes they have granted and under the same rules. Clone platforms such as Delphi and HeyGen can read a public slice of the core in the same way.
+
+A vibeclone raises questions of its own (capability boundaries, disclosure norms, delegation limits, identity verification) that deserve more than a section. For this paper one sentence suffices: the vibegraph is the prerequisite. A stand-in can only be as true to its owner as the record it reads. The vibeclone is not built yet; it is coming soon.
 
 ---
 
@@ -495,7 +511,7 @@ Three things share the name, and the analogy row is the one to remember: the web
 
 **The noun.** "vibegraph" is a common noun and carries no trademark. The word is released as generic on purpose, the way "knowledge graph" and "social graph" went generic, and the way AGENTS.md was given away so it would spread. Whether the domain names carry marks is a separate question being confirmed with a trademark attorney; nothing in this paper is legal advice, and no mark is claimed on the word.
 
-**The framework.** vibegraph.md is the open specification: the layout in section 7, the root file, the link schema, the scopes, the handoff stanza, templates, a JSON schema for the front matter, and a complete worked example for a fictional owner so a reader can clone it, replace the example, and pass the acceptance test in under an hour. Templates, schema, and code are MIT. The specification prose is CC-BY 4.0. Anyone can build a vibegraph by hand, with their own tools, their own storage, and their own security posture, and anyone can build products that produce or consume one without asking. An identity standard that is not open is not a standard.
+**The framework.** vibegraph.md is the open specification: the layout in section 7, the root file, the link schema, the scopes, the handoff stanza, templates, a JSON schema for the front matter, and a complete worked example for a fictional owner so a reader can copy it, replace the example, and pass the acceptance test in under an hour. Templates, schema, and code are MIT. The specification prose is CC-BY 4.0. Anyone can build a vibegraph by hand, with their own tools, their own storage, and their own security posture, and anyone can build products that produce or consume one without asking. An identity standard that is not open is not a standard.
 
 **The app.** vibegraph.ai builds the center of a vibegraph: the identity core and the brands, plus the map of where everything else lives. It does not become a notes app, a memory layer, or a dashboard, and it does not build the organizational vibegraph.
 
@@ -507,7 +523,7 @@ For Brand Visuals, the app hands off rather than generating. After the Brand Con
 
 The export is the reference layout in section 7, with the handoff stanza pre-written into AGENTS.md and CLAUDE.md and only the areas the owner chose, each with its entries. A Context Sources step registers the systems the owner already uses. Nothing moves into the builder when a source is registered.
 
-The same layout can be served live over MCP, with scopes as grants and every read logged, through the part of the app called Connect. The identity core and the areas are free. Each build tier above that is a one-time purchase with unlimited edits and re-exports, and moving up a tier costs the difference. Connect is the one recurring charge: an optional monthly subscription on any tier, the free one included. An owner who lets it lapse keeps every grant for when they come back. Current tiers are at vibegraph.ai/pricing. The app is a convenience layered on the open framework, never a gate in front of it.
+The same layout can be served live over MCP, with scopes as grants and every read logged, through Vibegraph Sync. The identity core and the areas are free. Each build tier above that is a one-time purchase with unlimited edits and re-exports, and moving up a tier costs the difference. Vibegraph Sync is the one recurring charge: an optional monthly subscription on any tier, the free one included. An owner who lets it lapse keeps every grant for when they come back. Current tiers are at vibegraph.ai/pricing. The app is a convenience layered on the open framework, never a gate in front of it.
 
 Coming next is the vibecheck, the app's way of keeping a vibegraph living. At the start of each month it looks back at the month before, shows the owner how their vibes are changing, and proposes updates they can accept in a few clicks. It reads only the sources the owner has connected and granted, it changes nothing without the owner's approval, and it leaves room for what only the owner knows. The vibecheck is in development and not yet shipped.
 
@@ -518,6 +534,8 @@ Coming next is the vibecheck, the app's way of keeping a vibegraph living. At th
 The last two years settled whether AI can produce competent work. The next two are about context, and whose work it produces. Left uncalibrated, every model regresses to the same mean, and everyone who relies on it sounds a little more like everyone else.
 
 The fix is not a smarter model. It is a better starting point: a human-authored identity core and a root file every AI reads first, linked by kind and scope to the brands, areas, and tools that make up the rest of one human's graph. Small enough to paste into a chat today. Structured enough to serve an agent fleet tomorrow. Private by default, permissioned by design, grounded in instruments older and sturdier than any of the tools that will consume it. Kept current as its owner changes, and never rewritten without their say.
+
+The aim is to create with AI, not by AI. The point of view stays its owner's, and AI does the labor.
 
 Every AI you use should run on your vibegraph. Your notes app, your memory layer, and your agents are context sources of it. The open framework at vibegraph.md defines its shape. vibegraph.ai builds its center.
 
@@ -561,7 +579,7 @@ Every AI you use should run on your vibegraph. Your notes app, your memory layer
 
 **vibecheck.** A monthly review of a vibegraph that shows its owner how their vibes are changing and proposes updates the owner approves or declines. In development at vibegraph.ai. One word, always lowercase.
 
-**vibeclone.** An agent that runs on a vibegraph and works in its owner's likeness, inward for the owner or outward as a public slice. A common noun, always lowercase.
+**vibeclone.** A disclosed stand-in for one human, powered by their vibegraph, that greets their visitors and hands them to the owner. It can also work for its owner as an agent in their own tools. Not built yet; coming soon. A common noun, always lowercase.
 
 **Claudia.** The AI coach in the guided builder at vibegraph.ai. She asks, drafts, and reviews from what the owner has already established.
 

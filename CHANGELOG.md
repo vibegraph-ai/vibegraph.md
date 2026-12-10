@@ -2,6 +2,17 @@
 
 All notable changes to the vibegraph.md specification are recorded here. The format follows [Keep a Changelog](https://keepachangelog.com).
 
+## [3.1] (December 2026)
+
+The handoff stanza and the root file stop describing the agent as emulating its owner. A minor revision: every vibegraph valid under 3.0 is valid under 3.1.
+
+### Changed
+- **The handoff stanza heading** is now `## Who you work for` (§6.1). The 3.0 heading, `## Who you emulate`, is still valid, and consumers and checkers MUST accept either. Producers SHOULD write the new one.
+- **The root file orientation** now reads "It tells you who you work for and where everything else lives." (§3.2).
+- **The acceptance test** (§9) now asks whether the output starts from the owner (their positions, their stories, their vocabulary) instead of whether it sounds like them.
+- **Conformance rule 13** accepts the stanza under either heading.
+- The template, the Maya Okafor example, the JSON schema descriptions and figure 4 declare `vibegraph: "3.1"` and use the new wording. The reproducible demo of October 15, 2026 is left as it was recorded.
+
 ## [3.0] (October 10, 2026)
 
 Context Sources and Areas become two concepts with a stated relationship, areas ship only when chosen and carry typed entries, and a vibegraph can be built for a business by someone who took no instruments.
