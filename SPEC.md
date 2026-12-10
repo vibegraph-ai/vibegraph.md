@@ -1,6 +1,6 @@
 # vibegraph.md specification
 
-**Version 3.0** · October 2026 · [vibegraph.md](https://vibegraph.md)
+**Version 3.1** · December 2026 · [vibegraph.md](https://vibegraph.md)
 
 This document defines the file convention for a vibegraph: the reference layout, VIBEGRAPH.md (the root file), the typed link schema, scopes and when rules, the node files, the handoff stanza, how AI systems consume a vibegraph, and the acceptance test. It is written for people building a vibegraph by hand and for developers building tools that produce, serve, or consume one. The [whitepaper](whitepaper/vibegraph-whitepaper.md) explains the reasoning; [vibegraph.ai](https://vibegraph.ai) is one builder that exports this layout; [`examples/maya-okafor.vibegraph/`](examples/maya-okafor.vibegraph) is a complete worked example.
 
@@ -97,13 +97,13 @@ Rules:
 
 ## 3. The root file: VIBEGRAPH.md
 
-VIBEGRAPH.md is the orchestrator. An agent handed only this file knows who it emulates, what exists, what to read first, and what it may not read.
+VIBEGRAPH.md is the orchestrator. An agent handed only this file knows who it works for, what exists, what to read first, and what it may not read.
 
 ### 3.1 Front matter
 
 ```yaml
 ---
-vibegraph: "3.0"
+vibegraph: "3.1"
 owner: Maya Okafor
 role: owner
 identity: identity/maya-okafor.md
@@ -113,7 +113,7 @@ updated: 2026-10-10
 
 | Field | Required | Value |
 |---|---|---|
-| `vibegraph` | Yes | The specification version this vibegraph targets, as a quoted string. `"3.0"` for this document. |
+| `vibegraph` | Yes | The specification version this vibegraph targets, as a quoted string. `"3.1"` for this document. A vibegraph that declares `"3.0"` is still valid (see [§12](#12-versioning)). |
 | `owner` | Yes | The display name of the person or business this vibegraph represents. |
 | `role` | No | Who built and maintains it: `owner` (the person it describes), `staff` (someone who works for the owner or the business), `agency` (an outside party). Absent means `owner`. |
 | `identity` | Yes | Relative path to the identity file. |
@@ -129,7 +129,7 @@ The body has, in this order:
 2. The orientation, which SHOULD be these four sentences verbatim:
 
    ```
-   Read this file first. It tells you who you emulate and where everything else lives.
+   Read this file first. It tells you who you work for and where everything else lives.
    Read entries marked `when: always` before any task. Read `when: on-task` entries only when the
    task needs them. Never read `scope: private` entries unless the owner has granted them for this session.
    Context sources are where context lives; areas are what it is about, and an area's entries point into sources.
@@ -145,7 +145,7 @@ The body has, in this order:
 
 ```markdown
 ---
-vibegraph: "3.0"
+vibegraph: "3.1"
 owner: Maya Okafor
 role: owner
 identity: identity/maya-okafor.md
@@ -154,7 +154,7 @@ updated: 2026-10-10
 
 # Maya Okafor's vibegraph
 
-Read this file first. It tells you who you emulate and where everything else lives.
+Read this file first. It tells you who you work for and where everything else lives.
 Read entries marked `when: always` before any task. Read `when: on-task` entries only when the
 task needs them. Never read `scope: private` entries unless the owner has granted them for this session.
 Context sources are where context lives; areas are what it is about, and an area's entries point into sources.
@@ -417,13 +417,15 @@ Common placements: note apps and knowledge stores (Obsidian, Logseq, Notion, Tan
 Put this in AGENTS.md, and the same text in CLAUDE.md, in any repository or workspace the owner works in. A producer that writes AGENTS.md or CLAUDE.md MUST write these four lines byte for byte:
 
 ```markdown
-## Who you emulate
+## Who you work for
 Before starting, read `VIBEGRAPH.md` (in this repo, or at `~/vibegraph/VIBEGRAPH.md`).
 It defines the person and brands this work belongs to. Follow its read order and scopes.
 Do not read entries marked `scope: private` unless they have been granted for this session.
 ```
 
 Both files are needed: Codex, Cursor, Copilot, and Gemini CLI read AGENTS.md; Claude Code reads CLAUDE.md. Where a repository already has either file, the stanza is appended to it.
+
+Version 3.0 used the heading `## Who you emulate`. A stanza with that heading and the same three lines below it is still valid: consumers and checkers MUST accept either heading. Producers SHOULD write the 3.1 heading.
 
 ### 6.2 Placement modes
 
@@ -485,7 +487,7 @@ The minimal correct consumer behavior: read VIBEGRAPH.md first, follow its read 
 
 ## 9. The acceptance test
 
-Open a fresh session in any model. Paste VIBEGRAPH.md, the identity file, and one brand file. Ask for a piece of work the owner does often. The output should sound like the owner on the first generation. If it does not, the core is incomplete, not the tool.
+Open a fresh session in any model. Paste VIBEGRAPH.md, the identity file, and one brand file. Ask for a piece of work the owner does often. The output should start from the owner: their positions, their stories, their vocabulary. If it could have been written for anyone, the core is incomplete, not the tool.
 
 ---
 
@@ -505,7 +507,7 @@ A producer's export conforms to this specification when:
 10. Every area folder contains `index.md`, and every line under its `## Entries` carries `scope`, `when`, and `access` from `file`, `link`, `mcp`, `ask`.
 11. Every `in:` on an entry names a `slug` present in `context-sources.md`.
 12. If `context-sources.md` exists, every row has a unique lowercase-hyphenated `slug`.
-13. If `AGENTS.md` or `CLAUDE.md` exists, it contains the handoff stanza byte for byte.
+13. If `AGENTS.md` or `CLAUDE.md` exists, it contains the handoff stanza byte for byte, under either heading in [§6.1](#61-the-handoff-stanza).
 
 JSON Schemas for the front matter of the root file and the node files are in [`schema/`](schema).
 
@@ -522,7 +524,7 @@ JSON Schemas for the front matter of the root file and the node files are in [`s
 
 ## 12. Versioning
 
-This document is version 3.0, and a vibegraph that targets it declares `vibegraph: "3.0"` in its root file.
+This document is version 3.1, and a vibegraph that targets it declares `vibegraph: "3.1"` in its root file. Version 3.1 is a minor revision of 3.0, so a vibegraph that declares `"3.0"` remains valid.
 
 Versions are `MAJOR.MINOR`:
 

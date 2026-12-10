@@ -387,7 +387,7 @@ def figure3():
 
 ROOT_LINES = [
     "---",
-    'vibegraph: "3.0"',
+    'vibegraph: "3.1"',
     "owner: Maya Okafor",
     "role: owner",
     "identity: identity/maya-okafor.md",
@@ -395,7 +395,7 @@ ROOT_LINES = [
     "---",
     "# Maya Okafor's vibegraph",
     "Read this file first. It tells you who you",
-    "emulate and where everything else lives.",
+    "work for and where everything else lives.",
     "## Identity",
     "- [Maya Okafor](identity/maya-okafor.md)",
     "    · kind: identity · scope: public · when: always",

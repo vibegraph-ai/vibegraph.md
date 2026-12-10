@@ -19,7 +19,7 @@ A vibegraph is the network of identity, context, knowledge, and memory that gove
 
 ## The paste test
 
-Open a fresh session in any model. Paste `VIBEGRAPH.md`, `identity/maya-okafor.md`, and `brands/maya-okafor.brand.md`. Ask for something Maya writes every week, for example: "Draft this Tuesday's newsletter intro about why a kickoff checklist beats a kickoff call." The draft should sound like Maya on the first try: calm, specific, dry, no exclamation points. If it does not, the core is incomplete, not the tool.
+Open a fresh session in any model. Paste `VIBEGRAPH.md`, `identity/maya-okafor.md`, and `brands/maya-okafor.brand.md`. Ask for something Maya writes every week, for example: "Draft this Tuesday's newsletter intro about why a kickoff checklist beats a kickoff call." The draft should start from Maya on the first try: her case for checklists over calls, in her calm, specific, dry register, with no exclamation points. If it could have been written for anyone, the core is incomplete, not the tool.
 
 ## Make it yours
 
