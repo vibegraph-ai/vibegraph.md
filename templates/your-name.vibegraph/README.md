@@ -14,7 +14,7 @@ A blank vibegraph in the [vibegraph.md reference layout](../../SPEC.md#2-the-ref
 
 ## The paste test
 
-Open a fresh session in any model. Paste `VIBEGRAPH.md`, your identity file, and your personal brand file. Ask for a piece of work you do often. The output should sound like you on the first generation. If it does not, the core is incomplete, not the tool.
+Open a fresh session in any model. Paste `VIBEGRAPH.md`, your identity file, and your personal brand file. Ask for a piece of work you do often. The output should start from you: your positions, your stories, your vocabulary. If it could have been written for anyone, the core is incomplete, not the tool.
 
 ## Add an area
 

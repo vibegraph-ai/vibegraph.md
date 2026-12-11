@@ -1,5 +1,5 @@
 ---
-vibegraph: "3.0"
+vibegraph: "3.1"
 owner: Your Name
 role: owner
 identity: identity/your-name.md
@@ -8,7 +8,7 @@ updated: 2026-10-10
 
 # Your Name's vibegraph
 
-Read this file first. It tells you who you emulate and where everything else lives.
+Read this file first. It tells you who you work for and where everything else lives.
 Read entries marked `when: always` before any task. Read `when: on-task` entries only when the
 task needs them. Never read `scope: private` entries unless the owner has granted them for this session.
 Context sources are where context lives; areas are what it is about, and an area's entries point into sources.

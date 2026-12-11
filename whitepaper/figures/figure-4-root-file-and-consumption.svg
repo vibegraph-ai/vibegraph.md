@@ -6,7 +6,7 @@
 <text x="438.0" y="74.0" font-family="Inter, sans-serif" font-size="12" font-weight="400" fill="#6b6b6b" text-anchor="end">root file</text>
 <line x1="40.0" y1="90.0" x2="460.0" y2="90.0" stroke="#e2e2e2" stroke-width="1.0"/>
 <text x="62" y="116.0" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10.5" fill="#6b6b6b" font-weight="400" xml:space="preserve">---</text>
-<text x="62" y="133.8" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10.5" fill="#0a0a0a" font-weight="400" xml:space="preserve">vibegraph: "3.0"</text>
+<text x="62" y="133.8" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10.5" fill="#0a0a0a" font-weight="400" xml:space="preserve">vibegraph: "3.1"</text>
 <text x="62" y="151.6" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10.5" fill="#0a0a0a" font-weight="400" xml:space="preserve">owner: Maya Okafor</text>
 <text x="62" y="169.4" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10.5" fill="#0a0a0a" font-weight="400" xml:space="preserve">role: owner</text>
 <text x="62" y="187.2" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10.5" fill="#0a0a0a" font-weight="400" xml:space="preserve">identity: identity/maya-okafor.md</text>
@@ -14,7 +14,7 @@
 <text x="62" y="222.8" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10.5" fill="#6b6b6b" font-weight="400" xml:space="preserve">---</text>
 <text x="62" y="240.6" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10.5" fill="#0a0a0a" font-weight="500" xml:space="preserve"># Maya Okafor's vibegraph</text>
 <text x="62" y="258.4" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10.5" fill="#0a0a0a" font-weight="400" xml:space="preserve">Read this file first. It tells you who you</text>
-<text x="62" y="276.2" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10.5" fill="#0a0a0a" font-weight="400" xml:space="preserve">emulate and where everything else lives.</text>
+<text x="62" y="276.2" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10.5" fill="#0a0a0a" font-weight="400" xml:space="preserve">work for and where everything else lives.</text>
 <text x="62" y="294.0" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10.5" fill="#0a0a0a" font-weight="500" xml:space="preserve">## Identity</text>
 <text x="62" y="311.8" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10.5" fill="#0a0a0a" font-weight="400" xml:space="preserve">- [Maya Okafor](identity/maya-okafor.md)</text>
 <text x="62" y="329.6" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10.5" fill="#0a0a0a" font-weight="400" xml:space="preserve">    · <tspan fill="#5a4bd1">kind:</tspan> identity · <tspan fill="#5a4bd1">scope:</tspan> public · <tspan fill="#5a4bd1">when:</tspan> always</text>
