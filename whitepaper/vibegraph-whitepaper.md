@@ -303,12 +303,12 @@ See [context-sources.md](context-sources.md). Summary:
 - Obsidian vault "Notes" · kind: source · scope: scoped · locator: ~/Notes
 - Claude memory · kind: memory · scope: scoped · seeded from this vibegraph on 2026-10-10
 - Delivery OS site repo · kind: project · scope: scoped · locator: github.com/deliveryos/site (has its own AGENTS.md)
-- Writing agent · kind: agent · scope: private · when: on-grant · reads: identity, brands, areas/skills · never: areas/finances, areas/health, areas/journals
+- Writing agent · kind: agent · scope: private · when: on-grant · reads: identity, brands, areas/skills · never: areas/money, areas/health, areas/journals
 
 ## Areas
 - [Career](areas/career/index.md) · kind: area · scope: scoped · when: on-task (resumes, bios, and client applications)
 - [Skills](areas/skills/index.md) · kind: area · scope: scoped · when: on-task (any repeatable workflow)
-- [Finances](areas/finances/index.md) · kind: area · scope: private · when: on-grant
+- [Money](areas/money/index.md) · kind: area · scope: private · when: on-grant
 - [Health](areas/health/index.md) · kind: area · scope: private · when: on-grant
 - [Journals](areas/journals/index.md) · kind: area · scope: private · when: on-grant
 
@@ -359,7 +359,7 @@ maya-okafor.vibegraph/
     ├── skills/
     │   ├── index.md
     │   └── *.SKILL.md           skills in SKILL.md form, loadable by any harness that reads it
-    ├── finances/index.md
+    ├── money/index.md
     ├── health/index.md
     └── journals/index.md
 ```
@@ -389,7 +389,7 @@ Two placement modes. Standalone: the vibegraph lives in its own folder and repos
 
 **2. Persistent workspace context.** Most serious AI tools have a persistent-context surface: Claude's Projects, ChatGPT's custom GPTs and project instructions, and their equivalents. A vibegraph loads cleanly into all of them. Set it once per workspace and every conversation there starts calibrated.
 
-**3. Live access over MCP.** The Model Context Protocol gives agents a standard way to request data at runtime. A vibegraph served over MCP reads the same VIBEGRAPH.md schema as the files on disk: kinds become resource types, scopes become grants, `when` rules become defaults for what a client sees before asking, and every read is logged. An agent asks for exactly the node it needs, when it needs it, within what the owner granted. Your writing agent reads the identity core and the skills area; your finance agent reads the finances area and nothing else. Because the server serves the exported layout, the hosted graph and the local graph are the same shape, and a tool that walks one can walk the other. What gets served is the graph: the core, the brands, the registry of context sources, and each granted area's index with the entries that client may see. The material an entry points to stays where it lives. A served entry tells the agent where to look, and the agent can follow it only with its own access to that place.
+**3. Live access over MCP.** The Model Context Protocol gives agents a standard way to request data at runtime. A vibegraph served over MCP reads the same VIBEGRAPH.md schema as the files on disk: kinds become resource types, scopes become grants, `when` rules become defaults for what a client sees before asking, and every read is logged. An agent asks for exactly the node it needs, when it needs it, within what the owner granted. Your writing agent reads the identity core and the skills area; your finance agent reads the money area and nothing else. Because the server serves the exported layout, the hosted graph and the local graph are the same shape, and a tool that walks one can walk the other. What gets served is the graph: the core, the brands, the registry of context sources, and each granted area's index with the entries that client may see. The material an entry points to stays where it lives. A served entry tells the agent where to look, and the agent can follow it only with its own access to that place.
 
 **4. Seeding memory layers.** Memory systems, platform-native and dedicated, face a cold-start problem: they know nothing until they have watched you for weeks, and what they learn is inference. A vibegraph solves the cold start. Loaded as seed context, it gives a memory layer a verified, owner-authored foundation that observation then extends. They are the substrate; the vibegraph is the schema. The two compose.
 
@@ -427,7 +427,7 @@ The scope vocabulary in section 7 is the permission model. It has four rules.
 
 **Scoped means named.** A `scoped` node is exposed to named tools or purposes. A scoped node with no grant behaves as private.
 
-**Grants are per client, per node, and logged.** When a vibegraph is served, each connected client holds its own grants. A client granted the personal brand and the skills area cannot read finances, however thoroughly that client is compromised. Every read is written to a log the owner can inspect, so the owner can always answer "what has this tool actually seen?"
+**Grants are per client, per node, and logged.** When a vibegraph is served, each connected client holds its own grants. A client granted the personal brand and the skills area cannot read the money area, however thoroughly that client is compromised. Every read is written to a log the owner can inspect, so the owner can always answer "what has this tool actually seen?"
 
 **Entries are judged one at a time.** An entry carries its own scope, and the most restrictive scope on its line governs. A private entry inside a scoped area is withheld from a client that holds the area.
 

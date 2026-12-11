@@ -203,7 +203,7 @@ figcaption { font-style: italic; font-size: 8.8pt; color: #52525b; text-align: c
 <text x="926.0" y="479.0" font-family="'IBM Plex Mono', Menlo, monospace" font-size="13" font-weight="500" fill="#0a0a0a" text-anchor="start">skills/</text>
 <text x="926.0" y="498.0" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11" font-weight="400" fill="#6b6b6b" text-anchor="start">scope: scoped · on-task</text>
 <rect x="912.0" y="522.0" width="228.0" height="56.0" rx="8" fill="#ffffff" stroke="#e2e2e2" stroke-width="1.0"/>
-<text x="926.0" y="547.0" font-family="'IBM Plex Mono', Menlo, monospace" font-size="13" font-weight="500" fill="#0a0a0a" text-anchor="start">finances/</text>
+<text x="926.0" y="547.0" font-family="'IBM Plex Mono', Menlo, monospace" font-size="13" font-weight="500" fill="#0a0a0a" text-anchor="start">money/</text>
 <text x="926.0" y="566.0" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11" font-weight="400" fill="#6b6b6b" text-anchor="start">scope: private · on-grant</text>
 <text x="916.0" y="750.0" font-family="'IBM Plex Mono', Menlo, monospace" font-size="11" font-weight="400" fill="#6b6b6b" text-anchor="start">areas/&lt;area&gt;/index.md</text>
 </svg>
@@ -601,12 +601,12 @@ See [context-sources.md](context-sources.md). Summary:
 - Obsidian vault &quot;Notes&quot; · kind: source · scope: scoped · locator: ~/Notes
 - Claude memory · kind: memory · scope: scoped · seeded from this vibegraph on 2026-10-10
 - Delivery OS site repo · kind: project · scope: scoped · locator: github.com/deliveryos/site (has its own AGENTS.md)
-- Writing agent · kind: agent · scope: private · when: on-grant · reads: identity, brands, areas/skills · never: areas/finances, areas/health, areas/journals
+- Writing agent · kind: agent · scope: private · when: on-grant · reads: identity, brands, areas/skills · never: areas/money, areas/health, areas/journals
 
 ## Areas
 - [Career](areas/career/index.md) · kind: area · scope: scoped · when: on-task (resumes, bios, and client applications)
 - [Skills](areas/skills/index.md) · kind: area · scope: scoped · when: on-task (any repeatable workflow)
-- [Finances](areas/finances/index.md) · kind: area · scope: private · when: on-grant
+- [Money](areas/money/index.md) · kind: area · scope: private · when: on-grant
 - [Health](areas/health/index.md) · kind: area · scope: private · when: on-grant
 - [Journals](areas/journals/index.md) · kind: area · scope: private · when: on-grant
 
@@ -645,7 +645,7 @@ See [context-sources.md](context-sources.md). Summary:
     ├── skills/
     │   ├── index.md
     │   └── *.SKILL.md           skills in SKILL.md form, loadable by any harness that reads it
-    ├── finances/index.md
+    ├── money/index.md
     ├── health/index.md
     └── journals/index.md
 </code></pre>
@@ -663,7 +663,7 @@ Do not read entries marked `scope: private` unless they have been granted for th
 </div><div class="keep"><h3>7.5 Four consumption modes</h3>
 <p><strong>1. Direct context.</strong> Paste the root file, the identity file, and one brand file into any chat, or attach the exported files to any tool that accepts them. This works today, in every AI product on the market, and it is the canonical mode. For AI builders, the corollary: a vibegraph is structured markdown, so if your product accepts text, it already supports vibegraphs.</p>
 <p><strong>2. Persistent workspace context.</strong> Most serious AI tools have a persistent-context surface: Claude's Projects, ChatGPT's custom GPTs and project instructions, and their equivalents. A vibegraph loads cleanly into all of them. Set it once per workspace and every conversation there starts calibrated.</p>
-<p><strong>3. Live access over MCP.</strong> The Model Context Protocol gives agents a standard way to request data at runtime. A vibegraph served over MCP reads the same VIBEGRAPH.md schema as the files on disk: kinds become resource types, scopes become grants, <code>when</code> rules become defaults for what a client sees before asking, and every read is logged. An agent asks for exactly the node it needs, when it needs it, within what the owner granted. Your writing agent reads the identity core and the skills area; your finance agent reads the finances area and nothing else. Because the server serves the exported layout, the hosted graph and the local graph are the same shape, and a tool that walks one can walk the other. What gets served is the graph: the core, the brands, the registry of context sources, and each granted area's index with the entries that client may see. The material an entry points to stays where it lives. A served entry tells the agent where to look, and the agent can follow it only with its own access to that place.</p>
+<p><strong>3. Live access over MCP.</strong> The Model Context Protocol gives agents a standard way to request data at runtime. A vibegraph served over MCP reads the same VIBEGRAPH.md schema as the files on disk: kinds become resource types, scopes become grants, <code>when</code> rules become defaults for what a client sees before asking, and every read is logged. An agent asks for exactly the node it needs, when it needs it, within what the owner granted. Your writing agent reads the identity core and the skills area; your finance agent reads the money area and nothing else. Because the server serves the exported layout, the hosted graph and the local graph are the same shape, and a tool that walks one can walk the other. What gets served is the graph: the core, the brands, the registry of context sources, and each granted area's index with the entries that client may see. The material an entry points to stays where it lives. A served entry tells the agent where to look, and the agent can follow it only with its own access to that place.</p>
 <p><strong>4. Seeding memory layers.</strong> Memory systems, platform-native and dedicated, face a cold-start problem: they know nothing until they have watched you for weeks, and what they learn is inference. A vibegraph solves the cold start. Loaded as seed context, it gives a memory layer a verified, owner-authored foundation that observation then extends. They are the substrate; the vibegraph is the schema. The two compose.</p>
 </div><div class="keep"><h3>7.6 The acceptance test</h3>
 <p>Open a fresh session in any model. Paste VIBEGRAPH.md, the identity file, and one brand file. Ask for a piece of work the owner does often. The output should start from the owner: their positions, their stories, their vocabulary. If it could have been written for anyone, the core is incomplete, not the tool. This is the test the reference repository's README leads with.</p>
@@ -701,7 +701,7 @@ Do not read entries marked `scope: private` unless they have been granted for th
 <text x="62" y="543.2" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10.5" fill="#0a0a0a" font-weight="500" xml:space="preserve">## Areas</text>
 <text x="62" y="561.0" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10.5" fill="#0a0a0a" font-weight="400" xml:space="preserve">- [Career](areas/career/index.md)</text>
 <text x="62" y="578.8" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10.5" fill="#0a0a0a" font-weight="400" xml:space="preserve">    · <tspan fill="#5a4bd1">kind:</tspan> area · <tspan fill="#5a4bd1">scope:</tspan> scoped · <tspan fill="#5a4bd1">when:</tspan> on-task</text>
-<text x="62" y="596.6" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10.5" fill="#0a0a0a" font-weight="400" xml:space="preserve">- [Finances](areas/finances/index.md)</text>
+<text x="62" y="596.6" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10.5" fill="#0a0a0a" font-weight="400" xml:space="preserve">- [Money](areas/money/index.md)</text>
 <text x="62" y="614.4" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10.5" fill="#0a0a0a" font-weight="400" xml:space="preserve">    · <tspan fill="#5a4bd1">kind:</tspan> area · <tspan fill="#5a4bd1">scope:</tspan> private · <tspan fill="#5a4bd1">when:</tspan> on-grant</text>
 <text x="62" y="632.2" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10.5" fill="#0a0a0a" font-weight="500" xml:space="preserve">## Read order</text>
 <text x="62" y="650.0" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10.5" fill="#0a0a0a" font-weight="400" xml:space="preserve">1. identity/maya-okafor.md</text>
@@ -769,7 +769,7 @@ Do not read entries marked `scope: private` unless they have been granted for th
 <p>The scope vocabulary in section 7 is the permission model. It has four rules.</p>
 <p><strong>Deny by default.</strong> Anything without a scope is private. Areas are <code>scoped</code> or <code>private</code> unless the owner says otherwise; the identity core and brands are <code>public</code> because they are written to be shared.</p>
 <p><strong>Scoped means named.</strong> A <code>scoped</code> node is exposed to named tools or purposes. A scoped node with no grant behaves as private.</p>
-<p><strong>Grants are per client, per node, and logged.</strong> When a vibegraph is served, each connected client holds its own grants. A client granted the personal brand and the skills area cannot read finances, however thoroughly that client is compromised. Every read is written to a log the owner can inspect, so the owner can always answer "what has this tool actually seen?"</p>
+<p><strong>Grants are per client, per node, and logged.</strong> When a vibegraph is served, each connected client holds its own grants. A client granted the personal brand and the skills area cannot read the money area, however thoroughly that client is compromised. Every read is written to a log the owner can inspect, so the owner can always answer "what has this tool actually seen?"</p>
 <p><strong>Entries are judged one at a time.</strong> An entry carries its own scope, and the most restrictive scope on its line governs. A private entry inside a scoped area is withheld from a client that holds the area.</p>
 <p>Tight scoping is not paranoia. Given the prompt-injection reality above, it is the mitigation.</p>
 <p>A scope decides what a vibegraph hands to a reader. It does not lock the place an entry points to. A drive or notes vault the owner connects to an AI tool directly is read under its own permissions, whatever the vibegraph says. A private scope does not encrypt a file, and a public scope does not publish one.</p>
