@@ -11,7 +11,7 @@ This folder is the [vibegraph.md](https://vibegraph.md) site.
 
 Repository settings, Pages: Source = Deploy from a branch, Branch = `v2.0`, Folder = `/docs`. The custom domain is `vibegraph.md` (declared in `CNAME`), with Enforce HTTPS on.
 
-The website references specification 3.0 on the `v3.0` branch. Its published PDF is copied from `v3.0` (`486655e`), alongside the website copy, while preserving the live site assets. The repository root on `v2.0` remains the version 2.0 source.
+The website references specification 3.1 on `main`. Its published PDF is copied from `main` (the whitepaper 3.1 build of December 2026), alongside the website copy, while preserving the live site assets. The repository root on `v2.0` remains the version 2.0 source.
 
 
 ## Website analytics
@@ -36,7 +36,7 @@ Run `node --test tests/newsletter.cjs`, `node tests/site-behavior.cjs` and `node
 
 ## Definition guide and structured data
 
-The website publishes from `v2.0`, not `main`. Target site pull requests at `v2.0`. The specification links deliberately target `v3.0`.
+The website publishes from `v2.0`, not `main`. Target site pull requests at `v2.0`. The specification links target `main`, which holds specification 3.1. Merge the specification change into `main` before publishing a site change that links to it.
 
 Edit the definition guide in `content/search.json`, then run `node scripts/build-search-pages.mjs`. This updates the homepage JSON-LD, `docs/what-is-a-vibegraph/index.html`, `docs/llms.txt`, and `docs/llms-full.txt`. The generator reuses the homepage's typography and design tokens and escapes content before emitting HTML. Commit the generated files since Pages serves static files without a build step. Change `dateModified` only for meaningful article revisions; retain the actual first publication date of October 14, 2026. The homepage is not an article.
 
@@ -51,7 +51,7 @@ The expanded text resource reuses the entire guide content and source list. It i
 
 ## Worked example editing
 
-Guide sections support escaped `paragraphs`, an optional `code` object with `caption`, `language`, and `text`, and optional ordered `items`. The generator emits the same example and steps in HTML and llms-full.txt. Keep the abbreviated root aligned with the linked 3.0 example. Label authored output illustrations clearly and retain the distinction between read rules and enforced access grants.
+Guide sections support escaped `paragraphs`, an optional `code` object with `caption`, `language`, and `text`, and optional ordered `items`. The generator emits the same example and steps in HTML and llms-full.txt. Keep the abbreviated root aligned with the linked 3.1 example. Label authored output illustrations clearly and retain the distinction between read rules and enforced access grants.
 
 Guide sections may also provide an `id` for direct links, `codeBlocks` for multiple unedited output transcripts, and `links` for source references. The actual demo section uses `reproducible-demo`. Keep the output text identical to the pinned archive and preserve its limitations and factual-review warning. These fields render in HTML and the expanded text reference.
 

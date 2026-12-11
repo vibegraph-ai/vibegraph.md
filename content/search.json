@@ -17,12 +17,12 @@
         "heading": "A concrete example",
         "paragraphs": [
           "Maya Okafor is the fictional owner in the public worked example. She helps solo consultants organize client delivery. Her identity file asks for matter-of-fact language. Her personal brand calls for calm, plainspoken writing and tighter, instructional LinkedIn posts.",
-          "This shortened VIBEGRAPH.md illustrates the version 3.0 convention. Paths are relative to Maya's folder. The complete example, including her identity and brand files, is linked under Sources and next steps."
+          "This shortened VIBEGRAPH.md illustrates the version 3.1 convention. Paths are relative to Maya's folder. The complete example, including her identity and brand files, is linked under Sources and next steps."
         ],
         "code": {
           "caption": "Shortened fictional VIBEGRAPH.md",
           "language": "markdown",
-          "text": "---\nvibegraph: \"3.0\"\nowner: Maya Okafor\nrole: owner\nidentity: identity/maya-okafor.md\nupdated: 2026-10-10\n---\n\n# Maya Okafor's vibegraph\n\n## Identity\n- [Maya Okafor](identity/maya-okafor.md) · kind: identity · scope: public · when: always\n\n## Brands\n- [Maya Okafor](brands/maya-okafor.brand.md) · kind: brand · type: personal · scope: public · when: always\n- [Delivery OS](brands/delivery-os.brand.md) · kind: brand · type: business · scope: public · when: on-task (Delivery OS work)\n\n## Areas\n- [Skills](areas/skills/index.md) · kind: area · scope: scoped · when: on-task (repeatable workflows)\n- [Finances](areas/finances/index.md) · kind: area · scope: private · when: on-grant\n\n## Read order\n1. identity/maya-okafor.md\n2. brands/maya-okafor.brand.md\n3. the brand or area the task names\n4. nothing else without a grant"
+          "text": "---\nvibegraph: \"3.1\"\nowner: Maya Okafor\nrole: owner\nidentity: identity/maya-okafor.md\nupdated: 2026-10-10\n---\n\n# Maya Okafor's vibegraph\n\n## Identity\n- [Maya Okafor](identity/maya-okafor.md) · kind: identity · scope: public · when: always\n\n## Brands\n- [Maya Okafor](brands/maya-okafor.brand.md) · kind: brand · type: personal · scope: public · when: always\n- [Delivery OS](brands/delivery-os.brand.md) · kind: brand · type: business · scope: public · when: on-task (Delivery OS work)\n\n## Areas\n- [Skills](areas/skills/index.md) · kind: area · scope: scoped · when: on-task (repeatable workflows)\n- [Finances](areas/finances/index.md) · kind: area · scope: private · when: on-grant\n\n## Read order\n1. identity/maya-okafor.md\n2. brands/maya-okafor.brand.md\n3. the brand or area the task names\n4. nothing else without a grant"
         },
         "items": [
           "The frontmatter names the owner, file convention version, and starting identity file. The date belongs to this fictional example.",
@@ -116,7 +116,7 @@
       {
         "heading": "Who created it, and is it open?",
         "paragraphs": [
-          "Ryan Charleston created vibegraph and maintains the open framework. Templates, schema, and code are available under the MIT license. Specification prose is available under CC-BY 4.0. The published specification linked here is version 3.0."
+          "Ryan Charleston created vibegraph and maintains the open framework. Templates, schema, and code are available under the MIT license. Specification prose is available under CC-BY 4.0. The published specification linked here is version 3.1."
         ]
       },
       {
@@ -129,12 +129,12 @@
     ],
     "sources": [
       {
-        "label": "Specification 3.0",
-        "href": "https://github.com/vibegraph-ai/vibegraph.md/blob/v3.0/SPEC.md"
+        "label": "Specification 3.1",
+        "href": "https://github.com/vibegraph-ai/vibegraph.md/blob/main/SPEC.md"
       },
       {
         "label": "Maya Okafor worked example",
-        "href": "https://github.com/vibegraph-ai/vibegraph.md/tree/v3.0/examples/maya-okafor.vibegraph"
+        "href": "https://github.com/vibegraph-ai/vibegraph.md/tree/main/examples/maya-okafor.vibegraph"
       },
       {
         "label": "Reproducible writing demo with actual outputs, October 15, 2026",
@@ -142,7 +142,7 @@
       },
       {
         "label": "Blank template",
-        "href": "https://github.com/vibegraph-ai/vibegraph.md/tree/v3.0/templates/your-name.vibegraph"
+        "href": "https://github.com/vibegraph-ai/vibegraph.md/tree/main/templates/your-name.vibegraph"
       },
       {
         "label": "Whitepaper",

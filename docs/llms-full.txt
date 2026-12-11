@@ -26,13 +26,13 @@ The open framework uses Markdown files and typed links. The lowercase name vibeg
 
 Maya Okafor is the fictional owner in the public worked example. She helps solo consultants organize client delivery. Her identity file asks for matter-of-fact language. Her personal brand calls for calm, plainspoken writing and tighter, instructional LinkedIn posts.
 
-This shortened VIBEGRAPH.md illustrates the version 3.0 convention. Paths are relative to Maya's folder. The complete example, including her identity and brand files, is linked under Sources and next steps.
+This shortened VIBEGRAPH.md illustrates the version 3.1 convention. Paths are relative to Maya's folder. The complete example, including her identity and brand files, is linked under Sources and next steps.
 
 Shortened fictional VIBEGRAPH.md
 
 ```markdown
 ---
-vibegraph: "3.0"
+vibegraph: "3.1"
 owner: Maya Okafor
 role: owner
 identity: identity/maya-okafor.md
@@ -158,7 +158,7 @@ You can create a vibegraph by hand using the specification and templates. You do
 
 ### Who created it, and is it open?
 
-Ryan Charleston created vibegraph and maintains the open framework. Templates, schema, and code are available under the MIT license. Specification prose is available under CC-BY 4.0. The published specification linked here is version 3.0.
+Ryan Charleston created vibegraph and maintains the open framework. Templates, schema, and code are available under the MIT license. Specification prose is available under CC-BY 4.0. The published specification linked here is version 3.1.
 
 ### How do I create my first vibegraph?
 
@@ -168,13 +168,13 @@ For a repository workflow, the framework provides a short handoff for AGENTS.md 
 
 ## Sources and next steps
 
-- [Specification 3.0](https://github.com/vibegraph-ai/vibegraph.md/blob/v3.0/SPEC.md)
+- [Specification 3.1](https://github.com/vibegraph-ai/vibegraph.md/blob/main/SPEC.md)
 
-- [Maya Okafor worked example](https://github.com/vibegraph-ai/vibegraph.md/tree/v3.0/examples/maya-okafor.vibegraph)
+- [Maya Okafor worked example](https://github.com/vibegraph-ai/vibegraph.md/tree/main/examples/maya-okafor.vibegraph)
 
 - [Reproducible writing demo with actual outputs, October 15, 2026](https://github.com/vibegraph-ai/vibegraph.md/tree/4410b6731e712d70178011f040c797c5fee972bf/examples/reproducible-demo-2026-10-15)
 
-- [Blank template](https://github.com/vibegraph-ai/vibegraph.md/tree/v3.0/templates/your-name.vibegraph)
+- [Blank template](https://github.com/vibegraph-ai/vibegraph.md/tree/main/templates/your-name.vibegraph)
 
 - [Whitepaper](https://vibegraph.md/whitepaper/vibegraph-whitepaper.pdf)
 
