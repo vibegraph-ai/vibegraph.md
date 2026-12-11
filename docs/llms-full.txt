@@ -50,7 +50,7 @@ updated: 2026-10-10
 
 ## Areas
 - [Skills](areas/skills/index.md) · kind: area · scope: scoped · when: on-task (repeatable workflows)
-- [Finances](areas/finances/index.md) · kind: area · scope: private · when: on-grant
+- [Money](areas/money/index.md) · kind: area · scope: private · when: on-grant
 
 ## Read order
 1. identity/maya-okafor.md
@@ -69,7 +69,7 @@ updated: 2026-10-10
 Suppose Maya asks, "Write a short LinkedIn post for solo consultants about making client handoffs repeatable. Use my personal voice. Do not invent results or client stories."
 
 1. Read VIBEGRAPH.md, then the always-read identity and personal brand files that Maya has provided.
-2. The task is about a repeatable workflow, so inspect the Skills area only if Maya has granted access. Read a linked workflow only when it is relevant and available. Do not read the private Finances area. A general personal post does not need the Delivery OS business brand.
+2. The task is about a repeatable workflow, so inspect the Skills area only if Maya has granted access. Read a linked workflow only when it is relevant and available. Do not read the private Money area. A general personal post does not need the Delivery OS business brand.
 3. Use the identity rules for direct language and the personal brand rules for short, instructional LinkedIn copy. If the task needs facts that are absent from the supplied files, ask Maya instead of filling them in.
 4. Return a draft for Maya to review. Check the wording against her voice and check each factual claim against the context she supplied.
 
