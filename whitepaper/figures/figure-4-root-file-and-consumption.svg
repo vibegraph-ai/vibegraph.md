@@ -32,7 +32,7 @@
 <text x="62" y="543.2" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10.5" fill="#0a0a0a" font-weight="500" xml:space="preserve">## Areas</text>
 <text x="62" y="561.0" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10.5" fill="#0a0a0a" font-weight="400" xml:space="preserve">- [Career](areas/career/index.md)</text>
 <text x="62" y="578.8" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10.5" fill="#0a0a0a" font-weight="400" xml:space="preserve">    · <tspan fill="#5a4bd1">kind:</tspan> area · <tspan fill="#5a4bd1">scope:</tspan> scoped · <tspan fill="#5a4bd1">when:</tspan> on-task</text>
-<text x="62" y="596.6" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10.5" fill="#0a0a0a" font-weight="400" xml:space="preserve">- [Finances](areas/finances/index.md)</text>
+<text x="62" y="596.6" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10.5" fill="#0a0a0a" font-weight="400" xml:space="preserve">- [Money](areas/money/index.md)</text>
 <text x="62" y="614.4" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10.5" fill="#0a0a0a" font-weight="400" xml:space="preserve">    · <tspan fill="#5a4bd1">kind:</tspan> area · <tspan fill="#5a4bd1">scope:</tspan> private · <tspan fill="#5a4bd1">when:</tspan> on-grant</text>
 <text x="62" y="632.2" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10.5" fill="#0a0a0a" font-weight="500" xml:space="preserve">## Read order</text>
 <text x="62" y="650.0" font-family="'IBM Plex Mono', Menlo, monospace" font-size="10.5" fill="#0a0a0a" font-weight="400" xml:space="preserve">1. identity/maya-okafor.md</text>

@@ -10,7 +10,7 @@ Areas are the domains of knowledge and working context you add when a real use c
    ```yaml
    ---
    kind: area
-   area: Finances
+   area: Money
    scope: private
    when: on-grant
    updated: 2026-10-10
@@ -22,7 +22,7 @@ Areas are the domains of knowledge and working context you add when a real use c
 5. Add one line under `## Areas` in `VIBEGRAPH.md`:
 
    ```
-   - [Finances](areas/finances/index.md) · kind: area · scope: private · when: on-grant
+   - [Money](areas/money/index.md) · kind: area · scope: private · when: on-grant
    ```
 
 Suggested personal areas: Health, Relationships, Career, Money, Play, Time, Tech, Goals, Library. Suggested business areas: Finance, Relationships and CRM, Marketing, Content and Brand, Operations. `area:` is free text; an owner may name areas outside the list.

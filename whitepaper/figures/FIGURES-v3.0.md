@@ -39,7 +39,7 @@ flowchart TB
   subgraph A["areas"]
     A1["career/"]
     A2["skills/"]
-    A3["finances/"]
+    A3["money/"]
   end
   R -- "kind: identity · scope: public · when: always" --> IC
   R -- "kind: brand · scope: public" --> B

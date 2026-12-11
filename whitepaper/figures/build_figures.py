@@ -149,7 +149,7 @@ def figure1():
     # areas
     x = xs[3] + 16
     areas = [("career/", "scope: scoped · on-task"), ("skills/", "scope: scoped · on-task"),
-             ("finances/", "scope: private · on-grant")]
+             ("money/", "scope: private · on-grant")]
     for i, (name, sub) in enumerate(areas):
         b += node(x, top + 56 + i * 68, 228, 56, name, [sub], MONO, 13)
     b.append(text(xs[3] + 20, foot, "areas/<area>/index.md", 11, MONO, MUTED))
@@ -413,7 +413,7 @@ ROOT_LINES = [
     "## Areas",
     "- [Career](areas/career/index.md)",
     "    · kind: area · scope: scoped · when: on-task",
-    "- [Finances](areas/finances/index.md)",
+    "- [Money](areas/money/index.md)",
     "    · kind: area · scope: private · when: on-grant",
     "## Read order",
     "1. identity/maya-okafor.md",

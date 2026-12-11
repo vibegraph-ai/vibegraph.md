@@ -2,6 +2,13 @@
 
 All notable changes to the vibegraph.md specification are recorded here. The format follows [Keep a Changelog](https://keepachangelog.com).
 
+## [Unreleased]
+
+No rule changes. Every vibegraph valid under 3.1 stays valid.
+
+### Changed
+- **The Maya Okafor example's private personal area** is now `areas/money/` ("Money") instead of `areas/finances/` ("Finances"), so the example uses the recommended personal area vocabulary in §5.5. The spec's example tree and root file, the template's example entry, the README, the framework page, figures 1 and 4, and the whitepaper (rebuilt PDF, still 39 pages) follow. Business brands keep "Finance" as their area. The reproducible demo of October 15, 2026 is left as it was recorded.
+
 ## [3.1] (December 2026)
 
 The handoff stanza and the root file stop describing the agent as emulating its owner. A minor revision: every vibegraph valid under 3.0 is valid under 3.1.

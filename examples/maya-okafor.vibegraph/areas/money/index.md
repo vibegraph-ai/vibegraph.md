@@ -1,12 +1,12 @@
 ---
 kind: area
-area: Finances
+area: Money
 scope: private
 when: on-grant
 updated: 2026-10-10
 ---
 
-# Finances
+# Money
 
 Private. Read only after Maya grants it for the session.
 
