@@ -8,6 +8,7 @@ No rule changes. Every vibegraph valid under 3.1 stays valid.
 
 ### Changed
 - **The Maya Okafor example's private personal area** is now `areas/money/` ("Money") instead of `areas/finances/` ("Finances"), so the example uses the recommended personal area vocabulary in §5.5. The spec's example tree and root file, the template's example entry, the README, the framework page, figures 1 and 4, and the whitepaper (rebuilt PDF, still 39 pages) follow. Business brands keep "Finance" as their area. The reproducible demo of October 15, 2026 is left as it was recorded.
+- **The whitepaper's section on the twelve elements** no longer says a model given them "writes exactly like the owner". It says the model starts from the owner's positions, stories, and vocabulary, the same claim the acceptance test (§9) makes.
 
 ## [3.1] (December 2026)
 
